@@ -1,0 +1,20 @@
+{
+  "name": "06-hono-simple-backend",
+  "version": "1.0.0",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "dev": "node --watch index.mjs",
+    "debug": "node --inspect index.mjs",
+    "debug:break": "node --inspect-brk index.mjs",
+    "tunnel": "cloudflared tunnel --url http://localhost:3002"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^5.0.0"
+  }
+}
